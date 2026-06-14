@@ -6,5 +6,6 @@ window.TRUMPPUMP = {
   dexEmbed: 'trumppump',
   pumpUrl: 'https://pump.fun',
   swapUrl: 'https://swap.pump.fun',
+  xUrl: 'https://x.com/Donald80coin',
   siteUrl: 'https://trumppump.fun'
 };

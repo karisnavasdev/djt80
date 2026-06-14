@@ -183,6 +183,19 @@ body {
   box-shadow: 0 6px 28px rgba(0, 212, 245, 0.5);
 }
 
+.btn-x {
+  background: #000000;
+  color: var(--white);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.btn-x:hover {
+  background: #111111;
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.65);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
 .btn-header {
   background: linear-gradient(135deg, var(--gold), var(--gold-dark));
   color: var(--navy);
@@ -515,6 +528,19 @@ main,
 .buy-card-dex:hover {
   border-color: var(--gold);
   box-shadow: 0 12px 40px rgba(255, 215, 0, 0.2);
+}
+
+.buy-card-x {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.buy-card-x:hover {
+  border-color: #ffffff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.buy-card-x .buy-card-cta {
+  color: var(--white);
 }
 
 .buy-card-icon {

@@ -16,6 +16,9 @@
   document.querySelectorAll('.dex-link').forEach(function (el) {
     el.href = cfg.dexUrl;
   });
+  document.querySelectorAll('.x-link').forEach(function (el) {
+    el.href = cfg.xUrl;
+  });
 
   const embed = document.querySelector('.dex-embed');
   if (embed) embed.src = embedSrc;
