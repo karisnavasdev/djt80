@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const cfg = window.TRUMPPUMP;
+  const cfg = window.3gbBrgtwyxPWeeWLynYxRj2tBBHDYfjdVTfa5gXzpump;
   if (!cfg) return;
 
   const embedParams = '?embed=1&loadChartSettings=0&chartLeftToolbar=0&chartDefaultOnMobile=1&chartTheme=dark&theme=dark&chartStyle=0&chartType=usd&interval=15';
