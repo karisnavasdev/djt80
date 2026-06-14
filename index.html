@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DONALD80 — Donald J. Trump 80th Birthday Celebration</title>
+  <meta name="description" content="Celebrate Donald J. Trump's 80th Birthday with DONALD80 — the official birthday party memecoin on Pump.fun!">
+  <meta name="keywords" content="DONALD80, Trump, birthday, memecoin, pump.fun, solana, Trumppump">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DONALD80 — Trump 80th Birthday Celebration">
+  <meta property="og:description" content="The biggest birthday party on Solana! Celebrate Trump's 80th with DONALD80 on Trumppump.">
+  <meta property="og:image" content="banner.png">
+  <meta property="og:image:width" content="1500">
+  <meta property="og:image:height" content="500">
+  <meta property="og:url" content="https://trumppump.fun">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DONALD80 — Trump 80th Birthday Celebration">
+  <meta name="twitter:description" content="The biggest birthday party on Solana! Celebrate Trump's 80th with DONALD80 on Trumppump.">
+  <meta name="twitter:image" content="banner.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+  <div class="confetti-layer" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo-link">
+        <img src="logo.png" alt="DONALD80 Logo" class="logo-img">
+        <span class="logo-text">DONALD80</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#chart">Chart</a>
+        <a href="#buy">Buy</a>
+      </nav>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-header pump-link">Buy Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-banner-wrap">
+        <img src="banner.png" alt="DONALD80 — Donald J. Trump 80th Birthday" class="hero-banner">
+        <div class="hero-glow"></div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="title-donald">DONALD</span><span class="title-80">80</span>
+        </h1>
+        <p class="hero-subtitle">Donald J. Trump's 80th Birthday Celebration</p>
+        <p class="hero-tagline">🎂 The biggest birthday party on Solana 🎉</p>
+        <div class="hero-cta">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg pump-link">
+            🚀 Buy on Pump.fun
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg swap-link">
+            💱 Buy on PumpSwap
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section ca-section">
+      <div class="container">
+        <div class="ca-card">
+          <div class="ca-badge">Trumppump</div>
+          <h2 class="section-title">Contract Address</h2>
+          <p class="ca-label">Official CA coming soon — trade DONALD80 on Trumppump</p>
+          <div class="ca-box">
+            <code id="contract-address" class="ca-address" data-copy="">Trumppump</code>
+            <button id="copy-ca" class="btn btn-copy" type="button" aria-label="Copy contract address">
+              <span class="copy-icon">📋</span>
+              <span class="copy-text">Copy</span>
+            </button>
+          </div>
+          <p class="ca-hint">CA launches soon — follow Dexscreener for the live chart</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">🎂</div>
+            <div class="stat-value">80</div>
+            <div class="stat-label">Years Young</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🇺🇸</div>
+            <div class="stat-value">DONALD</div>
+            <div class="stat-label">Make Crypto Great</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🎉</div>
+            <div class="stat-value">$DONALD80</div>
+            <div class="stat-label">Birthday Token</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">⚡</div>
+            <div class="stat-value">SOL</div>
+            <div class="stat-label">Powered by Solana</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chart" class="section chart-section">
+      <div class="container">
+        <h2 class="section-title">Live Chart</h2>
+        <p class="section-subtitle">Track Trumppump on Dexscreener — chart goes live at launch</p>
+        <div class="chart-wrap">
+          <div id="dexscreener-embed">
+            <iframe
+              class="dex-embed"
+              src="https://dexscreener.com/solana/trumppump?embed=1&loadChartSettings=0&chartLeftToolbar=0&chartDefaultOnMobile=1&chartTheme=dark&theme=dark&chartStyle=0&chartType=usd&interval=15"
+              title="Trumppump Dexscreener Chart"
+              allow="clipboard-write"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+        <div class="chart-links">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline dex-link">
+            View on Dexscreener ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="section buy-section">
+      <div class="container">
+        <h2 class="section-title">Join the Party</h2>
+        <p class="section-subtitle">Grab your slice of the birthday cake — launching soon on Trumppump!</p>
+        <div class="buy-grid">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="buy-card buy-card-pump pump-link">
+            <div class="buy-card-icon">🎈</div>
+            <h3>Pump.fun</h3>
+            <p>Buy DONALD80 on Trumppump launchpad</p>
+            <span class="buy-card-cta">Buy Now →</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="buy-card buy-card-swap swap-link">
+            <div class="buy-card-icon">💱</div>
+            <h3>PumpSwap</h3>
+            <p>Swap SOL for DONALD80 on PumpSwap DEX</p>
+            <span class="buy-card-cta">Swap Now →</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="buy-card buy-card-dex dex-link">
+            <div class="buy-card-icon">📊</div>
+            <h3>Dexscreener</h3>
+            <p>Charts, analytics & real-time price data</p>
+            <span class="buy-card-cta">View Chart →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section birthday-section">
+      <div class="container">
+        <div class="birthday-card">
+          <img src="logo.png" alt="Trump Birthday" class="birthday-img">
+          <div class="birthday-text">
+            <h2>Happy 80th Birthday, Mr. President!</h2>
+            <p>
+              Join millions celebrating the most legendary birthday in crypto history.
+              DONALD80 is the memecoin that throws the ultimate party — fireworks, confetti,
+              and moon missions included. No birthday is bigger than this one.
+            </p>
+            <div class="birthday-decor">
+              <span>🎂</span><span>🎈</span><span>🎁</span><span>🥳</span><span>🇺🇸</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="logo.png" alt="DONALD80" class="footer-logo">
+      <p class="footer-text">DONALD80 — Donald J. Trump 80th Birthday Celebration</p>
+      <p class="footer-disclaimer">This is a memecoin with no intrinsic value. For entertainment purposes only. Not financial advice.</p>
+      <div class="footer-links">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="pump-link">Pump.fun</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="swap-link">PumpSwap</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="dex-link">Dexscreener</a>
+      </div>
+      <p class="footer-copy">© 2026 DONALD80 · Trumppump</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
