@@ -45,6 +45,7 @@
       </a>
       <nav class="nav">
         <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
         <a href="#chart">Chart</a>
         <a href="#buy">Buy</a>
       </nav>
@@ -119,6 +120,45 @@
             <div class="stat-value">SOL</div>
             <div class="stat-label">Powered by Solana</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <h2 class="section-title">Meme Gallery</h2>
+        <p class="section-subtitle">The best DONALD80 birthday memes — framed &amp; ready to share</p>
+        <div class="gallery-grid">
+          <figure class="gallery-frame">
+            <button type="button" class="gallery-trigger" aria-label="View meme 1">
+              <img src="meme/HKv7xZEbQAAvohN.jpg" alt="DONALD80 meme 1" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="gallery-trigger" aria-label="View meme 2">
+              <img src="meme/HKwW1eJa4AAQeJy.jpg" alt="DONALD80 meme 2" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="gallery-trigger" aria-label="View meme 3">
+              <img src="meme/HKwW63WbEAAUrie.jpg" alt="DONALD80 meme 3" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="gallery-trigger" aria-label="View meme 4">
+              <img src="meme/HKwWbUNaMAAzvyr.jpg" alt="DONALD80 meme 4" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="gallery-trigger" aria-label="View meme 5">
+              <img src="meme/HKwWWzfbIAAFDGH.jpg" alt="DONALD80 meme 5" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="gallery-trigger" aria-label="View meme 6">
+              <img src="meme/HKwXL4abAAA-Zmw.jpg" alt="DONALD80 meme 6" loading="lazy">
+            </button>
+          </figure>
         </div>
       </div>
     </section>
@@ -214,8 +254,17 @@
     </div>
   </footer>
 
+  <div id="gallery-modal" class="gallery-modal" hidden>
+    <button type="button" class="gallery-modal-close" aria-label="Close gallery">&times;</button>
+    <figure class="gallery-modal-inner">
+      <img id="gallery-modal-img" src="" alt="">
+      <figcaption id="gallery-modal-caption"></figcaption>
+    </figure>
+  </div>
+
   <script src="js/config.js"></script>
   <script src="js/fireworks.js"></script>
+  <script src="js/gallery.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
